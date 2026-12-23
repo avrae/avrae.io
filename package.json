@@ -28,7 +28,7 @@
   "private": true,
   "dependencies": {
     "@angular/animations": "^19.2.25",
-    "@angular/build": "^19.2.27",
+    "@angular/build": "^22.3.2",
     "@angular/cdk": "^19.2.19",
     "@angular/common": "^19.2.25",
     "@angular/compiler": "^19.2.25",
